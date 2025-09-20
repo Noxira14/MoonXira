@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MoonXira</string>
+    
+    <!-- Main Activity -->
+    <string name="main_title">MoonXira</string>
+    <string name="monitor_button">Monitor</string>
+    <string name="attack_methods_title">Attack Methods</string>
+    <string name="status_ready">Ready</string>
+    <string name="methods_count">12</string>
+    <string name="active_attacks">0</string>
+    <string name="created_by">Created by Ibra Decode &amp; Komodigi Community</string>
+    
+    <!-- Attack Methods -->
+    <string name="method_moonxhttp_title">HTTP Flood Attack</string>
+    <string name="method_moonxhttp_desc">High-speed HTTP requests</string>
+    <string name="method_moonxfast_title">Fast Attack</string>
+    <string name="method_moonxfast_desc">Rapid connection flood</string>
+    <string name="method_moonxslow_title">Slow Attack</string>
+    <string name="method_moonxslow_desc">Slowloris-style attack</string>
+    <string name="method_moonxgbps_title">Gbps Attack</string>
+    <string name="method_moonxgbps_desc">High bandwidth flood</string>
+    <string name="method_moonxsyn_title">SYN Flood</string>
+    <string name="method_moonxsyn_desc">TCP SYN flood attack</string>
+    <string name="method_moonxrst_title">RST Attack</string>
+    <string name="method_moonxrst_desc">TCP RST packet flood</string>
+    <string name="method_moonxpps_title">PPS Attack</string>
+    <string name="method_moonxpps_desc">Packets per second flood</string>
+    <string name="method_moonxgood_title">Good Attack</string>
+    <string name="method_moonxgood_desc">Optimized flood method</string>
+    <string name="method_moonxhigh_title">High Attack</string>
+    <string name="method_moonxhigh_desc">High-intensity flood</string>
+    <string name="method_moonxstars_title">Stars Attack</string>
+    <string name="method_moonxstars_desc">Multi-vector attack</string>
+    <string name="method_moonxsus_title">Sus Attack</string>
+    <string name="method_moonxsus_desc">Stealth attack method</string>
+    <string name="method_moonxkill_title">Kill Attack</string>
+    <string name="method_moonxkill_desc">Termination flood</string>
+    
+    <!-- Attack Activity -->
+    <string name="attack_configuration">Attack Configuration</string>
+    <string name="target_url_hint">Target URL (e.g., https://example.com)</string>
+    <string name="duration_hint">Duration (seconds)</string>
+    <string name="threads_hint">Threads</string>
+    <string name="start_attack">START ATTACK</string>
+    <string name="stop_attack">STOP ATTACK</string>
+    <string name="attack_status">Attack Status</string>
+    <string name="ready_to_attack">Ready to attack</string>
+    <string name="attack_in_progress">Attack in progress...</string>
+    <string name="attack_completed">Attack completed!</string>
+    <string name="warning_message">⚠️ Use responsibly and only on systems you own or have permission to test</string>
+    
+    <!-- Monitor Activity -->
+    <string name="attack_monitor">Attack Monitor</string>
+    <string name="total_attacks">Total Attacks</string>
+    <string name="active">Active</string>
+    <string name="traffic">Traffic</string>
+    <string name="running_attacks">Running Attacks</string>
+    <string name="no_active_attacks">No active attacks</string>
+    <string name="start_attack_to_see">Start an attack to see it here</string>
+    
+    <!-- Status -->
+    <string name="status_running">Running</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_stopped">Stopped</string>
+    
+    <!-- Messages -->
+    <string name="attack_started">Attack started!</string>
+    <string name="attack_stopped">Attack stopped!</string>
+    <string name="enter_target_url">Please enter target URL</string>
+    <string name="enter_duration">Please enter duration</string>
+    <string name="enter_threads">Please enter threads</string>
+    
+    <!-- Navigation -->
+    <string name="back">Back</string>
+</resources>

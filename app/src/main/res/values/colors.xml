@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Dark Theme Colors -->
+    <color name="background_primary">#FF0A0A0F</color>
+    <color name="background_secondary">#FF1A1A2E</color>
+    <color name="card_background">#FF16213E</color>
+    <color name="input_background">#FF0E3460</color>
+    
+    <!-- Neon Colors -->
+    <color name="neon_blue">#FF00D4FF</color>
+    <color name="neon_purple">#FF9D4EDD</color>
+    <color name="neon_green">#FF39FF14</color>
+    <color name="neon_orange">#FFFF6B35</color>
+    <color name="neon_pink">#FFFF006E</color>
+    <color name="neon_cyan">#FF00FFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+    <color name="text_tertiary">#FF808080</color>
+    
+    <!-- Status Colors -->
+    <color name="status_running">#FF39FF14</color>
+    <color name="status_completed">#FF00D4FF</color>
+    <color name="status_failed">#FFFF3333</color>
+    <color name="status_stopped">#FFFF6B35</color>
+    
+    <!-- UI Elements -->
+    <color name="progress_background">#FF2A2A3E</color>
+    <color name="button_primary">#FF9D4EDD</color>
+    <color name="button_secondary">#FF00D4FF</color>
+    <color name="button_danger">#FFFF3333</color>
+    <color name="warning_text">#FFFF6B35</color>
+    
+    <!-- Gradients -->
+    <color name="gradient_start">#FF0A0A0F</color>
+    <color name="gradient_middle">#FF1A1A2E</color>
+    <color name="gradient_end">#FF16213E</color>
+</resources>
